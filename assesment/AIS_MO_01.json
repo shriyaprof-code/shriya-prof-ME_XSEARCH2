@@ -193,10 +193,8 @@
           "operator": "contains",
           "expected_value": "About"
         }
-      ],
-      "is_enabled": true,
-      "error_out": "Verify the URL contains About ",
-      "hint": "Ensure that you are clicking on About Wikipedia in the dropdown and the URL contains About"
+      ]
+      
     }
   ]
   }
