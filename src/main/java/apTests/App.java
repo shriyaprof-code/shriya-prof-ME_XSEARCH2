@@ -13,7 +13,10 @@ public class App {
         //TODO: call your test case functions one after other here
 
         tests.testCase01();
-
+        tests.testCase02();
+        tests.testCase03();
+        tests.testCase04();
+        tests.testCase05();
         //END Tests
 
 
@@ -24,3 +27,5 @@ public class App {
         new App().getGreeting();
     }
 }
+
+
